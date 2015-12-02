@@ -1,0 +1,29 @@
+* What's the converter
+Wonder.js has converter gulp task to convert model file(e.g., .obj,.md2...) to .wd engine data file.
+* Support
+Support converting .obj, .md2 to .wd file.
+* How to use it
+1. Ensure the "npm install" command is already executed in project dir.
+2. Enter converter dir:
+   #+BEGIN_SRC js
+     cd converter
+   #+END_SRC
+3. build converter:
+   #+BEGIN_SRC js
+     gulp build
+   #+END_SRC
+4. Execute convert command to convert:
+   #+BEGIN_SRC js
+     gulp convert
+   #+END_SRC
+
+The default source dir is "converter/source/" and the default dest dir is "converter/dest/". so you can add the "source"
+folder and put your model file there. After converting command you can get the .wd file in dest dir.
+
+You can specify both or one of the source dir and dest dir:
+#+BEGIN_SRC js
+  gulp convert --sourceDir yourSourceDir --destDir yourDestDir
+#+END_SRC
+
+* Show the model
+After getting your .wd file, you can refer to model_converter_xxx sample to load and show the model.
