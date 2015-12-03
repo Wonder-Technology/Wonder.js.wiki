@@ -1,3 +1,5 @@
+* Run in webstorm
+If you has webstorm, you can run the sample html file in it.
 * Double-click sample html file
 If the sample don't contain any assets(e.g., texture/model...), you can just double-click the html file and it should appear working in the browser (accessed as file:///example).
 * asset loaded from external files
