@@ -1,4 +1,4 @@
-- v0.2.0
+* v0.2.0
 
 add collider and physics
 
@@ -9,10 +9,10 @@ BoxCollider,SphereCollider,AABBShape,SphereShape
 Physics
 RigidBody,Collision,Constraint,Compound
 
-- v0.1.1
+* v0.1.1
 
 support Firefox of PC
 
-- v0.1.0
+* v0.1.0
 
 Now it can only used for simple cases. It need more optimization and functions.
