@@ -1,0 +1,32 @@
+# v0.3.0
+## Add
+### Picking
+- RayCast Picking
+
+### font
+- PlainFont
+can load .ttf file
+can draw 2d font
+
+- BitmapFont
+can load .fnt file
+can draw bitmap font from .fnt file and bitmap file(e.g. .png file)
+can operate single char(e.g. translate/rotate/scale single char)
+
+## Edit
+can bind mouse/keyboard event on specify dom
+
+# v0.2.0
+add collider and physics
+## Add
+- Collider
+BoxCollider,SphereCollider,AABBShape,SphereShape
+
+- Physics
+RigidBody,Collision,Constraint,Compound
+
+# v0.1.1
+support Firefox of PC
+
+# v0.1.0
+Now it can only used for simple cases. It need more optimization and functions.
