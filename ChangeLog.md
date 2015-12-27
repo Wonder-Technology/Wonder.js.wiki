@@ -5,10 +5,12 @@
 
 ### font
 - PlainFont
+
 can load .ttf file
 can draw 2d font
 
 - BitmapFont
+
 can load .fnt file
 can draw bitmap font from .fnt file and bitmap file(e.g. .png file)
 can operate single char(e.g. translate/rotate/scale single char)
