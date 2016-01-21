@@ -1,3 +1,2 @@
-- UI(coming soon)
+- Optimization(coming soon)
 - Render scene
-- Optimization
