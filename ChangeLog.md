@@ -1,3 +1,23 @@
+# v0.4.0 add more 2d ui element and event system
+## Add
+### more 2D UI
+add Image,Button,ProgressBar,Button
+add RectTransform
+add anchor
+InteractionUI(e.g. Button) can switch sprite transition and color transition
+
+### Event System
+add EventTriggerDetector
+add Event Script
+
+## Edit
+use tsconfig.json
+now GameObject is in GameObjectScene, UIObject is in UIObjectScene
+
+## Break Change
+rename Component->"gameObject" attr to "entityObject"
+
+
 # v0.3.0
 ## Add
 ### Picking
