@@ -1,3 +1,12 @@
+# v0.5.0
+add Octree
+## Add
+### Octree
+support frustum cull, ray intersect, collision
+
+##optimize
+optimize CubemapRendererTargetRenderer, TwoDRenderTargetRenderer
+
 # v0.4.0 
 add more 2d ui element and event system
 ## Add
