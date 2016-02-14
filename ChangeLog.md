@@ -1,3 +1,15 @@
+# v0.5.1
+## Add
+### loader
+support load .gltf(not support skin)
+
+### articulated animation
+support articulated animation
+support load articulated animation data from .gltf file
+
+### support emission
+LightMaterial support emission, emissionMap
+
 # v0.5.0
 add Octree
 ## Add
