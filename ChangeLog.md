@@ -9,6 +9,8 @@ support load articulated animation data from .gltf file
 
 ### support emission
 LightMaterial support emission, emissionMap
+## Break Change
+enum class named with "E" prefix
 
 # v0.5.0
 add Octree
