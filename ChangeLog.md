@@ -1,3 +1,12 @@
+# v0.5.2
+## Add 
+### city scene sample from .gltf file
+
+## Optimize
+### add benchmark test
+test 1000 basic boxes
+### optimize city scene to 60 fps
+
 # v0.5.1
 ## Add
 ### loader
