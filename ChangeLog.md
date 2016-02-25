@@ -1,3 +1,12 @@
+# v0.5.3
+## Add
+### Geometry LOD
+discrete switch and range-base selection
+
+### Break Change
+#### remove core/EntityObject/Skybox
+now user should create GameObject as the skybox object and add SkyboxRenderer to it, instead of directly create Skybox object.
+
 # v0.5.2
 ## Add 
 ### city scene sample from .gltf file
