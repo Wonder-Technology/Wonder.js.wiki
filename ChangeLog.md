@@ -1,3 +1,21 @@
+# v0.5.4
+## Add
+### Terrain
+support generate from height map
+support layer texture
+
+### Procedural Texture
+support animate procedural texture
+support custom procedural texture
+add marble,cloud,grass,brick,fire,road,wood procedural texture
+
+### Light Map
+support light map
+
+## Edit
+### Custom Shader
+change custom shader, read outer shader config file and outer glsl file
+
 # v0.5.3
 ## Add
 ### Geometry LOD
