@@ -1,2 +1,2 @@
-- Water(coming soon)
-- Instance
+- Terrain Detail(coming soon)
+- Instance(coming soon)
