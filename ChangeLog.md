@@ -1,3 +1,15 @@
+# v0.5.5
+## Add
+### Water
+support disturb by bumpMap
+support reflection by reflectionMap
+support refraction by refractionMap
+
+## Break Change
+### Add MirrorMaterial
+light_mirror sample now use MirrorMaterial instead of BasicMaterial as the mirror's material
+### BasicMaterial,LightMaterial remove "mirrorMap" attribute
+
 # v0.5.4
 ## Add
 ### Terrain
