@@ -1,3 +1,25 @@
+# v0.5.6
+## Add
+### Instance
+support batch draw call
+if hardware not support instance extension, can fallback to draw one instance in on draw call
+support interacting with other components(Octree,LOD,Shadow...)
+
+### EntityObject add "clone" method
+support clone gameObject, uiObject
+
+## Edit
+### Improve Shadow
+extract Shadow component
+support cast/receive instead of "renderList" with Light component
+support shadow layer(one layer, one shadow map)
+support add/remove shadow gameObject/layer at run time
+
+### Optimize Collision Detect
+
+## Break Change
+rename "copy" method to "clone"
+
 # v0.5.5
 ## Add
 ### Water
