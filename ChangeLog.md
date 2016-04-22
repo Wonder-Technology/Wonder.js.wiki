@@ -17,6 +17,9 @@ support add/remove shadow gameObject/layer at run time
 
 ### Optimize Collision Detect
 
+
+### move sample/loader/loader_gltf_city.html sample to demo/
+
 ## Break Change
 rename "copy" method to "clone"
 
