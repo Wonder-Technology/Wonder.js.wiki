@@ -1,2 +1,2 @@
-- Terrain Detail(coming soon)
-- Instance(coming soon)
+- Merge Material(coming soon)
+- Terrain Detail
