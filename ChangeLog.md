@@ -9,7 +9,7 @@ support interacting with other components(Octree,LOD,Shadow...)
 support clone gameObject, uiObject
 
 ## Edit
-### Improve Shadow
+### Rewrite Shadow
 extract Shadow component
 support cast/receive instead of "renderList" with Light component
 support shadow layer(one layer, one shadow map)
