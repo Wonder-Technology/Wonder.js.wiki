@@ -4,7 +4,7 @@
 
 ### Render queue sort
 sort by renderGroup,renderPrority,shader,texture,vbo
-add last use program cache to avoid use the same program
+add last used program cache to avoid use the same program
 add last binded buffer,texture cache to avoid duplicate bind
 add last sended uniform data cache to avoid duplicate send
 
