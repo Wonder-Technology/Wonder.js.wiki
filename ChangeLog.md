@@ -1,3 +1,32 @@
+# v0.5.7
+## Add
+### Merge gameObject
+
+### Render queue sort
+sort by renderGroup,renderPrority,shader,texture,vbo
+add last use program cache to avoid use the same program
+add last binded buffer,texture cache to avoid duplicate bind
+add last sended uniform data cache to avoid duplicate send
+
+### Add more benchmark test
+
+## Edit
+### Clone 
+support the cloned gameObject share the geometry of the source gameObject
+
+### Instance
+batch draw objects if hardware not support instance
+
+
+### Optimize city demo
+optimize load time from 6s to 2s
+optimize each frame spend time from 13ms to 7ms
+
+### Optimize benchmark_1000_basic_boxes test 
+optimize load time from 7s to 1.5s
+optimize each frame spend time from 27ms to 16ms
+
+
 # v0.5.6
 ## Add
 ### Instance
