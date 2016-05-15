@@ -19,12 +19,12 @@ batch draw objects if hardware not support instance
 
 
 ### Optimize city demo
-optimize load time from 6s to 2s
-optimize each frame spend time from 13ms to 7ms
+reduce load time from 6s to 2s
+reduce each frame from 13ms to 7ms
 
 ### Optimize benchmark_1000_basic_boxes test 
-optimize load time from 7s to 1.5s
-optimize each frame spend time from 27ms to 16ms
+reduce load time from 7s to 1.5s
+reduce each frame from 27ms to 16ms
 
 
 # v0.5.6
