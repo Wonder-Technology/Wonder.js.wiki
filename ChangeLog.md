@@ -1,3 +1,26 @@
+# v0.5.8
+
+## Add
+
+### Support VAO extension
+
+### Support Depth Texture
+
+### Batch Update Component
+now can update all entityObjects' components together to improve cache hit(data driven optimize)
+
+### Support Set WebGLContext Params
+now support set: alpha,depth,stencil,antialias,premultipliedAlpha,preserveDrawingBuffer
+
+### Support Set RenderTargetTexture->renderRate
+
+### Support Hardware Scaling
+
+## Edit
+### Update to Typescript@1.8.10 version 
+
+
+
 # v0.5.7
 ## Add
 ### Merge gameObject
