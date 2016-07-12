@@ -1,3 +1,19 @@
+# v0.6.0
+## Add
+
+### Support 3D Bitmap Font
+
+### Support Line
+
+### Support Arrow 
+
+
+## Edit
+### Import Chai Library For Assertion
+### tsconfig.json Now Support "filesGlob" field
+### Improve Compile
+now not use filePath.d.ts
+
 # v0.5.8
 
 ## Add
