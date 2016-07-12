@@ -12,7 +12,11 @@
 ### Import Chai Library For Assertion
 ### tsconfig.json Now Support "filesGlob" field
 ### Improve Compile
-now not use filePath.d.ts
+now remove filePath.d.ts
+make .js.map work
+
+
+
 
 # v0.5.8
 
