@@ -1,3 +1,13 @@
+# v0.6.1
+## Add
+### Support Sdf Font for Bitmap Font
+### Support Multi Page for Bitmap Font
+### Support Dash Line
+### Support Billboard
+support cylindrical billboard
+support spherical billboard
+
+
 # v0.6.0
 ## Add
 
