@@ -1,3 +1,13 @@
+# v0.6.2
+
+## Add
+### Add Pixel Render Test
+
+### Add Scene Render Test
+move most samples which is used for render to render test folder which is auto tested
+
+
+
 # v0.6.1
 ## Add
 ### Support Sdf Font for Bitmap Font
