@@ -8,7 +8,7 @@ move most samples which is used for render to render test folder which is auto t
 
 ```js
 //run auto render test task
-//note: now the render test is only passed in my macbook pro retain screen, it may fail in other screen!
+//note: now the render test is only passed in macbook pro retain screen, it may fail in other screen!
 gulp renderTest
 ```
 
