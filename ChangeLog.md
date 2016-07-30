@@ -6,6 +6,11 @@
 ### Add Scene Render Test
 move most samples which is used for render to render test folder which is auto tested
 
+```js
+//run auto render test task
+gulp renderTest
+```
+
 note: now the render test is only passed in my macbook pro retain screen, it may fail in other screen!
 
 ## Edit
