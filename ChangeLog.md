@@ -6,6 +6,19 @@
 ### Add Scene Render Test
 move most samples which is used for render to render test folder which is auto tested
 
+note: now the render test is only passed in my macbook pro retain screen, it may fail in other screen!
+
+## Edit
+### Support set pixelRatio by engine
+now Main->setConfig support "useDevicePixelRatio" flag, if it's true, the pixelRatio will be setted by engine:
+```js
+wd.Main.setConfig({
+    useDevicePixelRatio:true,
+    ...
+}).init();
+```
+
+
 
 
 # v0.6.1
