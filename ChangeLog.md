@@ -1,3 +1,26 @@
+# v0.7.0
+
+## Add
+### Add Height Map Generator Tool
+support Fault, MDP algorithm
+
+### Improve Terrain
+support mix map
+support bump map
+support get Terrain height
+
+### Add Grass
+support render in Grass Map way
+support render in Grass Instance way
+
+### Add GameObject LOD
+
+### Add outdoor demo
+add examples/demos/outdoor_scene/outdoor demo
+
+
+
+
 # v0.6.2
 
 ## Add
