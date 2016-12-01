@@ -1,3 +1,31 @@
+# v0.8.0
+## Add
+### add .fbx converter
+
+### add .gltf converter
+
+### support key frame->texture offset
+
+### add sound component
+support basic sound
+use web audio first, then fallback to html5 audio
+
+
+
+## Edit
+### rewrite .wd scene graph
+
+### rewrite .obj, .md2 converter
+
+### change the way of loading user script file
+now load user script file by using LoaderManager
+
+## Optimze
+### optimize event system
+
+
+
+
 # v0.7.0
 
 ## Add
