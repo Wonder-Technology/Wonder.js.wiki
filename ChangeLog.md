@@ -8,6 +8,7 @@
 
 ### add sound component
 support basic sound
+
 use web audio first, then fallback to html5 audio
 
 
@@ -15,6 +16,7 @@ use web audio first, then fallback to html5 audio
 ## Edit
 ### rewrite .wd scene graph
 support binary files which store primitive datas(e.g. position,normal,indice...)
+
 rewrite whole structure of .wd file
 
 
