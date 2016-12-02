@@ -27,7 +27,10 @@ now load user script file by using LoaderManager
 
 ## Optimze
 ### optimize event system
-
+### optimize scene graph
+only create gl texture object with the same texture data
+### optimize converter
+now the primitive datas of the converted .wd file only has the data which are used by indices
 
 
 
