@@ -1,3 +1,30 @@
+# v0.9.0
+## Add
+### support skin animation
+runtime support
+fbx converter support parse skin data
+
+### support mobile event
+support touch event
+add Point event to encapsulate mouse and touch event
+
+### add gulp task->packageAll, packageLite, packageCustom
+
+### converter support embedded
+
+
+## Edit
+### move can-be-separated-from-engine logic and user-can-extended logic to extension/ folder
+
+### fix many bugs
+
+
+## Optimize
+
+### not send color buffer data if geometry not has it
+
+
+
 # v0.8.0
 ## Add
 ### add .fbx converter
