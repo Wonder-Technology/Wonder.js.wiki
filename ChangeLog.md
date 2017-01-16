@@ -10,6 +10,8 @@ add Point event to encapsulate mouse and touch event
 
 ### add gulp task->packageAll, packageLite, packageCustom
 
+### add debug panel
+
 ### converter support embedded
 
 
