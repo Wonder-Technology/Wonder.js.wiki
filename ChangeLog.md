@@ -1,3 +1,23 @@
+# v1.0.0-alpha.1
+
+now begin rewrite engine!
+
+## Edit
+
+### use es6 import/export instead of namespace
+
+### use rollup to package
+
+### extract mini engine source
+only remain the code which is needed to "show a box"
+
+### remove lib/, use it as npm package
+
+### remove tool/, use it as npm package
+
+### remove test/
+
+
 # v0.9.0
 ## Add
 ### support skin animation
