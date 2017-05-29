@@ -1,3 +1,18 @@
+# v1.0.0-alpha.2
+
+## Edit
+### rewrite in data-oriented design
+
+### rewrite in functional programming
+
+### rewrite renderer in data-driven way
+extract render config files
+
+## benchmark
+benchmark test by compare wonder.js and threejs
+
+
+
 # v1.0.0-alpha.1
 
 now begin rewrite engine!
