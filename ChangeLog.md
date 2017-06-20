@@ -1,3 +1,11 @@
+# v1.0.0-alpha.3
+
+## Add
+### support multi thread render
+if browser not support render worker or sharedArrayBuffer, fall back to use single thread
+
+
+
 # v1.0.0-alpha.2
 
 ## Edit
