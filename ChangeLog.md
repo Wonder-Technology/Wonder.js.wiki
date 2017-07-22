@@ -1,3 +1,12 @@
+# v1.0.0-alpha.4
+
+## Add
+### light
+add ambient, direction, point light
+### texture
+add basic material->map
+add light material->diffuse map, specular map
+
 # v1.0.0-alpha.3
 
 ## Add
