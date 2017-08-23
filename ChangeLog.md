@@ -1,3 +1,17 @@
+# v1.0.0-alpha.5
+## Add
+### support defer shading
+support ambient light, direction light, point light
+scissor optimize
+
+### support webgl2
+support vao, ubo, glsl 3.0
+
+## optimize
+give benchmark report
+
+
+
 # v1.0.0-alpha.4
 
 ## Add
