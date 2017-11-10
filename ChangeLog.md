@@ -1,3 +1,27 @@
+# v1.0.0-alpha.7
+## edit
+### rewrite engine, pass "show box" demo
+use reason(based on ocaml) + bucklescript(compiler) to rewrite engine!
+
+### rewrite in functional programming way
+
+### use jest instead of jasmine for unit test
+
+
+##add 
+### data driven render
+
+##optimize 
+### optimize transform, parent-child, render
+
+
+# v1.0.0-alpha.6
+## Add
+### integrate with editor
+
+### support hot load texture
+
+
 # v1.0.0-alpha.5
 ## Add
 ### support defer shading
