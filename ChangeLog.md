@@ -1,5 +1,8 @@
 # v1.0.0-alpha.8
 ## add
+
+### add glsl compiler
+
 ### support dispose gameObject
 
 ### support batch dispose gameObject
