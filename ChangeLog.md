@@ -1,3 +1,14 @@
+# v1.0.0-alpha.8
+## add
+### support dispose gameObject
+
+### support batch dispose gameObject
+
+### support clone gameObject
+
+### integrate with editor
+
+
 # v1.0.0-alpha.7
 ## edit
 ### rewrite engine, pass "show box" demo
