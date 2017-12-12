@@ -1,7 +1,9 @@
 # v1.0.0-alpha.10
 ## add
 ### instance
+
 add model matrix instance with basic material + basic render
+
 support static, dynamic switch for optimize
 
 
@@ -21,6 +23,7 @@ https://www.zybuluo.com/yangyc/note/983825
 ## edit
 ### refactor ecs architecture
 extract admin, common, utils, helper
+
 system<->data is many to many
 
 ## fix
