@@ -1,3 +1,48 @@
+# v1.0.0-alpha.10
+## add
+### instance
+add model matrix instance with basic material + basic render
+support static, dynamic switch for optimize
+
+
+
+## optimize
+### transform
+#### change defer update to immediate update 
+
+### data oriented
+#### remove transform, meshRenderer, geometry buffer
+
+### give benchmark report
+https://www.zybuluo.com/yangyc/note/983825
+
+
+
+## edit
+### refactor ecs architecture
+extract admin, common, utils, helper
+system<->data is many to many
+
+## fix
+### fix dispose component
+now dispose data
+
+
+# v1.0.0-alpha.9
+## optimize
+### share geometry
+shared geometry share one buffer
+
+cloneGameObject share geometry
+
+### reduce bandwidth
+only send u_vMatrix, u_pMatrix once per shader per loop
+
+
+
+
+
+
 # v1.0.0-alpha.8
 ## add
 
