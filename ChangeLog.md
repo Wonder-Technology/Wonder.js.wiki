@@ -1,4 +1,21 @@
 # v1.0.0-alpha.10
+
+## add
+### redo/undo
+support redo/undo whole state
+
+### support material->color
+
+## optimize
+### support shared material
+clone support share material by config
+
+
+
+
+
+
+# v1.0.0-alpha.10
 ## add
 ### instance
 
